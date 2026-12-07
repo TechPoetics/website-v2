@@ -30,6 +30,15 @@ export default buildConfig({
     importMap: {
       baseDir: path.resolve(dirname),
     },
+    meta: {
+      icons: [
+        {
+          rel: 'icon',
+          type: 'image/svg',
+          url: '/favicon.svg',
+        },
+      ],
+    },
     user: Users.slug,
     livePreview: {
       breakpoints: [
